@@ -191,7 +191,7 @@
   function showThanks(name, attend) {
     thanks.querySelector('[data-thanks]').textContent = attend === 'Không'
       ? 'Cảm ơn ' + name + ' đã báo cho chúng tôi. Mong có dịp gặp bạn sau!'
-      : 'Cảm ơn ' + name + '! Hẹn gặp bạn ngày 06.12.2026.';
+      : 'Cảm ơn ' + name + '! Hẹn gặp bạn ngày ' + (document.body.getAttribute('data-date') || '06.12.2026') + '.';
     form.hidden = true;
     thanks.hidden = false;
   }
